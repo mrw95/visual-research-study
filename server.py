@@ -444,6 +444,8 @@ def api_quotation():
         if not item:
             try:
                 import quote_cloud
+import utils.transport
+import utils.session
                 item = quote_cloud.find_item(quote_cloud.load_items(), qid)
             except Exception:
                 item = None
